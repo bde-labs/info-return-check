@@ -1,0 +1,31 @@
+mode=payments tax_year=2026 general_threshold_cents=200000 ($2,000.00) source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+summary rows_in_year=16 other_year_rows_ignored=1 payees=13 filings_required=5
+note each 1099-MISC box is tested on its own total; nonqualified deferred compensation (box 15) is not modeled
+payee V-001 payee_type=individual
+  box 1099-NEC box 1a rows=1 total_cents=199999 ($1,999.99) threshold_cents=200000 ($2,000.00) verdict=below-threshold source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-002 payee_type=individual
+  box 1099-NEC box 1a rows=1 total_cents=200000 ($2,000.00) threshold_cents=200000 ($2,000.00) verdict=file 1099-NEC box 1a source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-003 payee_type=individual
+  box 1099-NEC box 1a rows=1 total_cents=150000 ($1,500.00) threshold_cents=200000 ($2,000.00) verdict=below-threshold source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+  excluded reason="reported on 1099-K by the settlement entity" rows=1 total_cents=60000 ($600.00) source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-004 payee_type=individual
+  box 1099-NEC box 1a rows=2 total_cents=210000 ($2,100.00) threshold_cents=200000 ($2,000.00) verdict=file 1099-NEC box 1a source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-005 payee_type=corporation
+  excluded reason="exempt: corporation" rows=1 total_cents=300000 ($3,000.00) source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-006 payee_type=corporation
+  box 1099-NEC box 1a rows=1 total_cents=300000 ($3,000.00) threshold_cents=200000 ($2,000.00) verdict=file 1099-NEC box 1a source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-007 payee_type=exempt
+  excluded reason="exempt: tax-exempt-or-government" rows=1 total_cents=300000 ($3,000.00) source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-008 payee_type=individual
+  box 1099-MISC box 2 rows=1 total_cents=999 ($9.99) threshold_cents=1000 ($10.00) verdict=below-threshold source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-009 payee_type=individual
+  box 1099-MISC box 2 rows=1 total_cents=1000 ($10.00) threshold_cents=1000 ($10.00) verdict=file 1099-MISC box 2 source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-010 payee_type=corporation
+  box 1099-MISC box 10 rows=1 total_cents=59999 ($599.99) threshold_cents=60000 ($600.00) verdict=below-threshold source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-011 payee_type=corporation
+  box 1099-MISC box 10 rows=1 total_cents=60000 ($600.00) threshold_cents=60000 ($600.00) verdict=file 1099-MISC box 10 source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-012 payee_type=partnership
+  box 1099-MISC box 1 rows=1 total_cents=150000 ($1,500.00) threshold_cents=200000 ($2,000.00) verdict=below-threshold source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+  box 1099-MISC box 3 rows=1 total_cents=150000 ($1,500.00) threshold_cents=200000 ($2,000.00) verdict=below-threshold source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"
+payee V-013 payee_type=individual
+  excluded reason="excluded: merchandise" rows=1 total_cents=250000 ($2,500.00) source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"

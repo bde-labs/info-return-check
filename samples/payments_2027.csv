@@ -1,0 +1,6 @@
+payee_id,payee_type,payment_date,amount_cents,method,kind
+V-101,individual,2027-02-01,209999,check,services
+V-102,individual,2027-02-02,210000,ach,services
+V-103,corporation,2027-03-01,210000,check,medical
+V-104,individual,2027-03-15,1000,check,royalty
+V-105,individual,2026-12-31,300000,check,services
