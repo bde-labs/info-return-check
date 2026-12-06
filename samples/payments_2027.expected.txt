@@ -1,0 +1,11 @@
+mode=payments tax_year=2027 general_threshold_cents=210000 ($2,100.00) source="Rev. Proc. 2026-35 section 3.52"
+summary rows_in_year=4 other_year_rows_ignored=1 payees=4 filings_required=3
+note each 1099-MISC box is tested on its own total; nonqualified deferred compensation (box 15) is not modeled
+payee V-101 payee_type=individual
+  box 1099-NEC box 1a rows=1 total_cents=209999 ($2,099.99) threshold_cents=210000 ($2,100.00) verdict=below-threshold source="Rev. Proc. 2026-35 section 3.52"
+payee V-102 payee_type=individual
+  box 1099-NEC box 1a rows=1 total_cents=210000 ($2,100.00) threshold_cents=210000 ($2,100.00) verdict=file 1099-NEC box 1a source="Rev. Proc. 2026-35 section 3.52"
+payee V-103 payee_type=corporation
+  box 1099-MISC box 6 rows=1 total_cents=210000 ($2,100.00) threshold_cents=210000 ($2,100.00) verdict=file 1099-MISC box 6 source="Rev. Proc. 2026-35 section 3.52"
+payee V-104 payee_type=individual
+  box 1099-MISC box 2 rows=1 total_cents=1000 ($10.00) threshold_cents=1000 ($10.00) verdict=file 1099-MISC box 2 source="Instructions for Forms 1099-MISC and 1099-NEC (Rev. 12/2026)"

@@ -1,0 +1,2 @@
+payee_id,payee_type,payment_date,amount_cents,method,kind
+V-BAD,individual,2026-02-29,200000,check,services
