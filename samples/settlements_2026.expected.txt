@@ -1,0 +1,12 @@
+mode=k-settlements tax_year=2026 network_gross_gt_cents=2000000 ($20,000.00) network_rows_gt=200 source="Instructions for Form 1099-K (Rev. 12/2026)"
+summary rows=804 payees=5 filings_required=3
+payee K-001
+  channel card rows=1 gross_cents=1 ($0.01) verdict=file 1099-K (card) source="Instructions for Form 1099-K (Rev. 12/2026)"
+payee K-002
+  channel network rows=201 gross_cents=2000000 ($20,000.00) verdict=below-threshold source="Instructions for Form 1099-K (Rev. 12/2026)"
+payee K-003
+  channel network rows=201 gross_cents=2000001 ($20,000.01) verdict=file 1099-K (network) source="Instructions for Form 1099-K (Rev. 12/2026)"
+payee K-004
+  channel network rows=200 gross_cents=2000001 ($20,000.01) verdict=below-threshold source="Instructions for Form 1099-K (Rev. 12/2026)"
+payee K-005
+  channel network rows=201 gross_cents=3000000 ($30,000.00) verdict=file 1099-K (network) source="Instructions for Form 1099-K (Rev. 12/2026)"
